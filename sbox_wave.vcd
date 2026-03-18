@@ -1,0 +1,44 @@
+$date
+	Tue Mar 17 17:17:29 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_aes_sbox $end
+$var wire 8 ! out_byte [7:0] $end
+$var reg 8 " in_byte [7:0] $end
+$scope module uut $end
+$var wire 8 # in_byte [7:0] $end
+$var reg 8 $ out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1100011 $
+b0 #
+b0 "
+b1100011 !
+$end
+#10
+b1111100 !
+b1111100 $
+b1 "
+b1 #
+#20
+b1110110 !
+b1110110 $
+b1111 "
+b1111 #
+#30
+b11111010 !
+b11111010 $
+b10100 "
+b10100 #
+#40

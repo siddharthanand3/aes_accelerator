@@ -1,0 +1,297 @@
+$date
+	Tue Mar 17 17:31:53 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_aes_round $end
+$var wire 128 ! state_out [127:0] $end
+$var reg 128 " round_key [127:0] $end
+$var reg 128 # state_in [127:0] $end
+$scope module uut $end
+$var wire 128 $ round_key [127:0] $end
+$var wire 128 % state_in [127:0] $end
+$var wire 128 & state_out [127:0] $end
+$var wire 128 ' after_sub_bytes [127:0] $end
+$var wire 128 ( after_shift_rows [127:0] $end
+$var wire 128 ) after_mix_columns [127:0] $end
+$scope module u_add $end
+$var wire 128 * round_key [127:0] $end
+$var wire 128 + state_out [127:0] $end
+$var wire 128 , state_in [127:0] $end
+$upscope $end
+$scope module u_mix $end
+$var wire 128 - state_out [127:0] $end
+$var wire 128 . state_in [127:0] $end
+$scope module col0 $end
+$var wire 32 / col_in [31:0] $end
+$var wire 32 0 col_out [31:0] $end
+$var wire 8 1 b3 [7:0] $end
+$var wire 8 2 b2 [7:0] $end
+$var wire 8 3 b1 [7:0] $end
+$var wire 8 4 b0 [7:0] $end
+$scope function xtime $end
+$var reg 8 5 x [7:0] $end
+$upscope $end
+$upscope $end
+$scope module col1 $end
+$var wire 32 6 col_in [31:0] $end
+$var wire 32 7 col_out [31:0] $end
+$var wire 8 8 b3 [7:0] $end
+$var wire 8 9 b2 [7:0] $end
+$var wire 8 : b1 [7:0] $end
+$var wire 8 ; b0 [7:0] $end
+$scope function xtime $end
+$var reg 8 < x [7:0] $end
+$upscope $end
+$upscope $end
+$scope module col2 $end
+$var wire 32 = col_in [31:0] $end
+$var wire 32 > col_out [31:0] $end
+$var wire 8 ? b3 [7:0] $end
+$var wire 8 @ b2 [7:0] $end
+$var wire 8 A b1 [7:0] $end
+$var wire 8 B b0 [7:0] $end
+$scope function xtime $end
+$var reg 8 C x [7:0] $end
+$upscope $end
+$upscope $end
+$scope module col3 $end
+$var wire 32 D col_in [31:0] $end
+$var wire 32 E col_out [31:0] $end
+$var wire 8 F b3 [7:0] $end
+$var wire 8 G b2 [7:0] $end
+$var wire 8 H b1 [7:0] $end
+$var wire 8 I b0 [7:0] $end
+$scope function xtime $end
+$var reg 8 J x [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module u_shift $end
+$var wire 128 K state_out [127:0] $end
+$var wire 128 L state_in [127:0] $end
+$upscope $end
+$scope module u_sub $end
+$var wire 128 M state_in [127:0] $end
+$var wire 128 N state_out [127:0] $end
+$scope begin sbox_loop[0] $end
+$var parameter 2 O i $end
+$scope module sbox_inst $end
+$var wire 8 P in_byte [7:0] $end
+$var reg 8 Q out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[1] $end
+$var parameter 2 R i $end
+$scope module sbox_inst $end
+$var wire 8 S in_byte [7:0] $end
+$var reg 8 T out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[2] $end
+$var parameter 3 U i $end
+$scope module sbox_inst $end
+$var wire 8 V in_byte [7:0] $end
+$var reg 8 W out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[3] $end
+$var parameter 3 X i $end
+$scope module sbox_inst $end
+$var wire 8 Y in_byte [7:0] $end
+$var reg 8 Z out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[4] $end
+$var parameter 4 [ i $end
+$scope module sbox_inst $end
+$var wire 8 \ in_byte [7:0] $end
+$var reg 8 ] out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[5] $end
+$var parameter 4 ^ i $end
+$scope module sbox_inst $end
+$var wire 8 _ in_byte [7:0] $end
+$var reg 8 ` out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[6] $end
+$var parameter 4 a i $end
+$scope module sbox_inst $end
+$var wire 8 b in_byte [7:0] $end
+$var reg 8 c out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[7] $end
+$var parameter 4 d i $end
+$scope module sbox_inst $end
+$var wire 8 e in_byte [7:0] $end
+$var reg 8 f out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[8] $end
+$var parameter 5 g i $end
+$scope module sbox_inst $end
+$var wire 8 h in_byte [7:0] $end
+$var reg 8 i out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[9] $end
+$var parameter 5 j i $end
+$scope module sbox_inst $end
+$var wire 8 k in_byte [7:0] $end
+$var reg 8 l out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[10] $end
+$var parameter 5 m i $end
+$scope module sbox_inst $end
+$var wire 8 n in_byte [7:0] $end
+$var reg 8 o out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[11] $end
+$var parameter 5 p i $end
+$scope module sbox_inst $end
+$var wire 8 q in_byte [7:0] $end
+$var reg 8 r out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[12] $end
+$var parameter 5 s i $end
+$scope module sbox_inst $end
+$var wire 8 t in_byte [7:0] $end
+$var reg 8 u out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[13] $end
+$var parameter 5 v i $end
+$scope module sbox_inst $end
+$var wire 8 w in_byte [7:0] $end
+$var reg 8 x out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[14] $end
+$var parameter 5 y i $end
+$scope module sbox_inst $end
+$var wire 8 z in_byte [7:0] $end
+$var reg 8 { out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin sbox_loop[15] $end
+$var parameter 5 | i $end
+$scope module sbox_inst $end
+$var wire 8 } in_byte [7:0] $end
+$var reg 8 ~ out_byte [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1111 |
+b1110 y
+b1101 v
+b1100 s
+b1011 p
+b1010 m
+b1001 j
+b1000 g
+b111 d
+b110 a
+b101 ^
+b100 [
+b11 X
+b10 U
+b1 R
+b0 O
+$end
+#0
+$dumpvars
+b1100011 ~
+b0 }
+b10000010 {
+b10001 z
+b10010011 x
+b100010 w
+b11000011 u
+b110011 t
+b11011 r
+b1000100 q
+b11111100 o
+b1010101 n
+b110011 l
+b1100110 k
+b11110101 i
+b1110111 h
+b11000100 f
+b10001000 e
+b11101110 c
+b10011001 b
+b10101100 `
+b10101010 _
+b11101010 ]
+b10111011 \
+b1001011 Z
+b11001100 Y
+b11000001 W
+b11011101 V
+b101000 T
+b11101110 S
+b10110 Q
+b11111111 P
+b1100011100000101001001111000011000110111111110000110011111101011100010011101110101011001110101001001011110000010010100000010110 N
+b100010010001000110011010001000101010101100110011101111000100010011001101010101011101111001100110111011110111011111111 M
+b1100011100000101001001111000011000110111111110000110011111101011100010011101110101011001110101001001011110000010010100000010110 L
+b1100011111111001010110000010110000110111110111000101000110000111100010011000001100100111111010101001011100000100011001111101010 K
+b1001011 J
+b1001011 I
+b10000010 H
+b110011 G
+b11101010 F
+b11010010111010111000101010100011 E
+b1001011100000100011001111101010 D
+b11000100 C
+b11000100 B
+b11000001 A
+b10010011 @
+b11110101 ?
+b10101101000001100011110011110100 >
+b11000100110000011001001111110101 =
+b11011 <
+b11011 ;
+b11101110 :
+b101000 9
+b11000011 8
+b11110100011001111111101101110110 7
+b11011111011100010100011000011 6
+b1100011 5
+b1100011 4
+b11111100 3
+b10101100 2
+b10110 1
+b1100011011110011110011011011001 0
+b1100011111111001010110000010110 /
+b1100011111111001010110000010110000110111110111000101000110000111100010011000001100100111111010101001011100000100011001111101010 .
+b1100011011110011110011011011001111101000110011111111011011101101010110100000110001111001111010011010010111010111000101010100011 -
+b1100011011110011110011011011001111101000110011111111011011101101010110100000110001111001111010011010010111010111000101010100011 ,
+b1110010011010001111011111001000111001010111011011101010011001111011110000010111001011011110010111000011111110101001101110110010 +
+b10001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001 *
+b1100011011110011110011011011001111101000110011111111011011101101010110100000110001111001111010011010010111010111000101010100011 )
+b1100011111111001010110000010110000110111110111000101000110000111100010011000001100100111111010101001011100000100011001111101010 (
+b1100011100000101001001111000011000110111111110000110011111101011100010011101110101011001110101001001011110000010010100000010110 '
+b1110010011010001111011111001000111001010111011011101010011001111011110000010111001011011110010111000011111110101001101110110010 &
+b100010010001000110011010001000101010101100110011101111000100010011001101010101011101111001100110111011110111011111111 %
+b10001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001 $
+b100010010001000110011010001000101010101100110011101111000100010011001101010101011101111001100110111011110111011111111 #
+b10001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001 "
+b1110010011010001111011111001000111001010111011011101010011001111011110000010111001011011110010111000011111110101001101110110010 !
+$end
+#10
